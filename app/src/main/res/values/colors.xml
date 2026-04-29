@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="sipo_primary">#FF1E77C1</color>
+    <color name="sipo_primary_dark">#FF155A91</color>
+    <color name="sipo_secondary">#FFE87722</color>
+    <color name="sipo_secondary_dark">#FFC85F12</color>
+    <color name="sipo_nav_header">#FF1E77C1</color>
+    <color name="sipo_panel_bg">#FFF4F6F8</color>
+    <color name="login_screen_bg">#FFFFFFFF</color>
+    <color name="login_title_blue">#1E77C1</color>
+    <color name="login_button_bg">#6B7F95</color>
+    <color name="login_success_green">#2E7D32</color>
+    <color name="chat_header_blue">#2196F3</color>
+    <color name="chat_background">#FFF5F5F5</color>
+    <color name="chat_bubble_outgoing">#1976D2</color>
+    <color name="chat_bubble_incoming">#E0E0E0</color>
+    <color name="chat_bubble_system">#EEEEEE</color>
+    <color name="chat_send_button">#2196F3</color>
+    <color name="catalogo_badge_usado">#FFE87722</color>
+    <color name="catalogo_precio_azul">#FF1E77C1</color>
+    <color name="catalogo_star">#FFFFC107</color>
+    <color name="catalogo_subtitulo">#99000000</color>
+</resources>

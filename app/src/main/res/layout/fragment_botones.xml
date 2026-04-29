@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.botones.BotonesFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btn_publicar_producto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/sipo_primary"
+            android:text="PUBLICAR PRODUCTO"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn_enviar_oferta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/sipo_secondary"
+            android:text="ENVIAR OFERTA DE TRUEQUE"
+            android:textColor="@color/white" />
+
+        <ToggleButton
+            android:id="@+id/toggle_calificacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textOff="☆ Calificar"
+            android:textOn="★ Calificado" />
+
+        <Switch
+            android:id="@+id/switch_notificaciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Activar notificaciones" />
+
+        <TextView
+            android:id="@+id/tv_resultado_boton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="@string/botones_resultado_default"
+            android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>

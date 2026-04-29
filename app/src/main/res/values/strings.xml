@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SIPO</string>
+    <string name="nav_header_desc">Encabezado de navegación</string>
+    <string name="nav_header_title">SIPO</string>
+    <string name="nav_header_subtitle">Intercambio seguro de productos</string>
+
+    <string name="menu_catalogo">Catálogo</string>
+    <string name="menu_busqueda">Búsqueda de ofertas</string>
+    <string name="menu_perfil">Perfil</string>
+    <string name="menu_ayuda">Centro de ayuda</string>
+    <string name="menu_fotos">Fotos</string>
+    <string name="menu_video">Video</string>
+    <string name="menu_web">Web</string>
+    <string name="menu_botones">Botones</string>
+
+    <string name="login_title">SIPO</string>
+    <string name="login_hint_email">Correo Electrónico</string>
+    <string name="login_hint_password">Contraseña</string>
+    <string name="login_button">INICIAR SESIÓN</string>
+    <string name="login_success">¡Login exitoso! Bienvenido a SIPO</string>
+    <string name="login_menu_cd">Menú</string>
+    <string name="login_register_hint">¿No tienes cuenta? Regístrate (demo)</string>
+
+    <string name="catalogo_title">Productos para intercambio</string>
+    <string name="catalogo_sipo_heading">Catálogo SIPO</string>
+    <string name="catalogo_search_hint">Buscar por palabra clave</string>
+    <string name="catalogo_badge_usado">Usado</string>
+    <string name="catalogo_imagen_cd">Foto del producto</string>
+    <string name="catalogo_empty">No hay productos que coincidan.</string>
+
+    <string name="detalle_intercambio">Tipo de intercambio</string>
+    <string name="detalle_valor">Valor estimado</string>
+    <string name="detalle_solicitar">Solicitar intercambio</string>
+    <string name="detalle_estado_ubicacion">Estado: usado · %1$s</string>
+    <string name="detalle_precio_referencia">Precio referencia</string>
+    <string name="detalle_ver_perfil">Ver Perfil</string>
+    <string name="detalle_imagen_principal_cd">Imagen principal del producto</string>
+    <string name="detalle_miniatura_cd">Miniatura de galería</string>
+    <string name="detalle_avatar_vendedor_cd">Avatar del vendedor</string>
+    <string name="detalle_video_thumb_cd">Vista previa del video institucional</string>
+    <string name="detalle_video_seccion_titulo">Politécnico Grancolombiano</string>
+    <string name="detalle_video_seccion_desc">Video tutorial del campus virtual institucional (YouTube).</string>
+    <string name="detalle_abrir_youtube">Ver video en YouTube</string>
+    <string name="detalle_estado_nuevo">Nuevo</string>
+    <string name="detalle_producto_no_encontrado">Producto no encontrado</string>
+    <string name="detalle_snackbar_perfil_demo">Perfil público del vendedor (demo).</string>
+    <string name="detalle_ofertar_trueque">OFERTAR TRUEQUE</string>
+    <string name="detalle_seller_rating">★ %1$s</string>
+    <string name="detalle_seller_trades">%1$d intercambios</string>
+
+    <string name="chat_hint">Escribe un mensaje…</string>
+    <string name="chat_send">Enviar</string>
+    <string name="chat_negociacion">Negociación</string>
+    <string name="chat_contact_name">William Porras</string>
+    <string name="chat_status_online">online</string>
+    <string name="chat_back">Volver</string>
+    <string name="chat_call">Llamar</string>
+    <string name="chat_attach">Adjuntar</string>
+
+    <string name="perfil_historial">Historial de intercambios</string>
+    <string name="perfil_badge_activo">Miembro SIPO · Cuenta activa</string>
+    <string name="perfil_badge_invitado">Modo invitado · Inicia sesión</string>
+    <string name="perfil_stat_intercambios">Intercambios</string>
+    <string name="perfil_stat_valoracion">Valoración</string>
+    <string name="perfil_seccion_ubicacion">Ubicación</string>
+    <string name="perfil_estrella">★</string>
+    <string name="perfil_sin_sesion">Sin sesión activa</string>
+    <string name="perfil_ubicacion_demo">Bogotá, Colombia · Zona de trueques (demo)</string>
+    <string name="perfil_ubicacion_sin_datos">Disponible al iniciar sesión</string>
+    <string name="perfil_historial_demo">· Permuta completada — Consola retro (demo)\n· Encime acordado — Libros técnicos (demo)</string>
+    <string name="perfil_historial_invitado">Aquí verás tus intercambios cuando inicies sesión.</string>
+    <string name="perfil_cerrar_sesion">Cerrar sesión</string>
+    <string name="ayuda_title">Centro de ayuda SIPO</string>
+    <string name="busqueda_title">Filtros de búsqueda</string>
+    <string name="busqueda_aplicar">Aplicar filtros</string>
+
+    <string name="fab_publicar">Publicar producto (próximamente)</string>
+    <string name="terms_notice">Los intercambios con encime se coordinan fuera de SIPO en esta versión demo.</string>
+    <string name="menu_logo">SIPO</string>
+    <string name="menu_subtitle">Sistema de Intercambio</string>
+    <string-array name="menu_izquierdo_items">
+        <item>Perfil</item>
+        <item>Fotos</item>
+        <item>Video</item>
+        <item>Web</item>
+        <item>Botones</item>
+    </string-array>
+    <string name="web_cargar">CARGAR</string>
+    <string name="web_hint_url">Ingrese URL</string>
+    <string name="video_titulo">Tutorial SIPO</string>
+    <string name="video_screen_title">Video SIPO</string>
+    <string name="video_screen_subtitle">Contenido institucional y tutoriales del Politécnico Grancolombiano.</string>
+    <string name="video_politecnico_card_title">Politécnico Grancolombiano</string>
+    <string name="video_politecnico_card_desc">Video tutorial del campus virtual (YouTube oficial).</string>
+    <string name="video_abrir_youtube">Ver video en YouTube</string>
+    <string name="video_thumb_cd">Vista previa del video</string>
+    <string name="video_otros_notice">El reproductor embebido puede abrirse en la app de YouTube para mejor experiencia.</string>
+    <string name="botones_resultado_default">Acción: (ninguna aún)</string>
+</resources>
